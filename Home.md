@@ -11,3 +11,7 @@ And now this guy from Altran comes and says: "Forget Eclipse! Thou shall use a m
 - You say what? This must be a joke. Is this how the homo sapiens must evolve and take mankind a step further?
 
 You tell me, because I've gone astray.
+
+This task manager was created with gedit on Linux and a Chrome web browser to lookup the API's.
+
+After delivering the first version, I could not bare it any longer and switched back to Eclipse. 
